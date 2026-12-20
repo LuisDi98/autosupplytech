@@ -48,7 +48,7 @@ export function ClientsView() {
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder="Buscar por nombre, código o tipo"
-            className="w-full rounded-lg border border-line bg-surface py-2.5 pr-3 pl-9 text-sm placeholder:text-muted focus:border-accent focus:outline-none"
+            className="w-full rounded-lg border border-field bg-surface py-2.5 pr-3 pl-9 text-sm placeholder:text-muted focus:border-accent focus:outline-none"
           />
         </label>
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filtrar por ruta">

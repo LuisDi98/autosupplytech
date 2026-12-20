@@ -79,3 +79,33 @@ export const ArrowRight = ({ className }: P) => (
     <path d="M5 12h14M13 6l6 6-6 6" />
   </svg>
 );
+export const PauseIcon = ({ className }: P) => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" className={className} fill="currentColor">
+    <rect x="6" y="5" width="4" height="14" rx="1" />
+    <rect x="14" y="5" width="4" height="14" rx="1" />
+  </svg>
+);
+export const RestartIcon = ({ className }: P) => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" className={className} {...base}>
+    <path d="M3 12a9 9 0 1 0 3-6.7" />
+    <path d="M3 4v5h5" />
+  </svg>
+);
+export const CheckIcon = ({ className }: P) => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" className={className} {...base} strokeWidth={3}>
+    <path d="m5 12 5 5 9-10" />
+  </svg>
+);
+export const CrosshairIcon = ({ className }: P) => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" className={className} {...base}>
+    <circle cx="12" cy="12" r="7" />
+    <circle cx="12" cy="12" r="2" />
+    <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+  </svg>
+);
+export const LayersIcon = ({ className }: P) => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" className={className} {...base}>
+    <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+    <path d="m3 13 9 5 9-5" />
+  </svg>
+);

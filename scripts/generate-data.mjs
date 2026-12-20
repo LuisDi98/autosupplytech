@@ -15,12 +15,12 @@ const int = (min, max) => Math.floor(between(min, max + 1));
 const depot = { name: "Centro de distribución AutoSupplyTech", place: "Cartago", lat: 9.8615, lng: -83.9372 };
 
 const zones = [
-  { code: "R01", name: "San José Centro", color: "#f5a524", centers: [[9.9327, -84.0796], [9.9365, -84.0570], [9.9273, -84.0915]] },
-  { code: "R02", name: "Heredia", color: "#02c2e2", centers: [[9.9989, -84.1168], [10.0021, -84.1442], [9.9893, -84.0982]] },
-  { code: "R03", name: "Alajuela", color: "#4ade80", centers: [[10.0163, -84.2141], [10.0035, -84.1876], [10.0221, -84.2327]] },
-  { code: "R04", name: "Escazú y Santa Ana", color: "#f472b6", centers: [[9.9186, -84.1396], [9.9325, -84.1822], [9.9420, -84.1580]] },
-  { code: "R05", name: "Curridabat y Tres Ríos", color: "#a78bfa", centers: [[9.9142, -84.0357], [9.9076, -83.9869], [9.9259, -84.0156]] },
-  { code: "R06", name: "Cartago", color: "#fb923c", centers: [[9.8644, -83.9194], [9.8840, -83.9445], [9.8492, -83.9077]] },
+  { code: "R01", name: "San José Centro", color: "#338ced", centers: [[9.9327, -84.0796], [9.9365, -84.0570], [9.9273, -84.0915]] },
+  { code: "R02", name: "Heredia", color: "#e76624", centers: [[9.9989, -84.1168], [10.0021, -84.1442], [9.9893, -84.0982]] },
+  { code: "R03", name: "Alajuela", color: "#00a888", centers: [[10.0163, -84.2141], [10.0035, -84.1876], [10.0221, -84.2327]] },
+  { code: "R04", name: "Escazú y Santa Ana", color: "#9887ef", centers: [[9.9186, -84.1396], [9.9325, -84.1822], [9.9420, -84.1580]] },
+  { code: "R05", name: "Curridabat y Tres Ríos", color: "#e24d8b", centers: [[9.9142, -84.0357], [9.9076, -83.9869], [9.9259, -84.0156]] },
+  { code: "R06", name: "Cartago", color: "#0aac23", centers: [[9.8644, -83.9194], [9.8840, -83.9445], [9.8492, -83.9077]] },
 ];
 
 const kinds = ["Panadería", "Repostería", "Cafetería", "Supermercado", "Pastelería", "Hotel"];

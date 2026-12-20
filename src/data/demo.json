@@ -11,7 +11,7 @@
   {
    "code": "R01",
    "name": "San José Centro",
-   "color": "#f5a524",
+   "color": "#338ced",
    "transport": "T-7201",
    "stops": [
     "C-4101",
@@ -31,7 +31,7 @@
   {
    "code": "R02",
    "name": "Heredia",
-   "color": "#02c2e2",
+   "color": "#e76624",
    "transport": "T-7202",
    "stops": [
     "C-4120",
@@ -53,7 +53,7 @@
   {
    "code": "R03",
    "name": "Alajuela",
-   "color": "#4ade80",
+   "color": "#00a888",
    "transport": "T-7203",
    "stops": [
     "C-4133",
@@ -73,7 +73,7 @@
   {
    "code": "R04",
    "name": "Escazú y Santa Ana",
-   "color": "#f472b6",
+   "color": "#9887ef",
    "transport": "T-7204",
    "stops": [
     "C-4147",
@@ -93,7 +93,7 @@
   {
    "code": "R05",
    "name": "Curridabat y Tres Ríos",
-   "color": "#a78bfa",
+   "color": "#e24d8b",
    "transport": "T-7205",
    "stops": [
     "C-4151",
@@ -113,7 +113,7 @@
   {
    "code": "R06",
    "name": "Cartago",
-   "color": "#fb923c",
+   "color": "#0aac23",
    "transport": "T-7206",
    "stops": [
     "C-4171",
