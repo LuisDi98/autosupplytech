@@ -45,6 +45,9 @@ body {
   background: #0b1620;
   font-family: var(--font-sans);
 }
+.ast-tiles {
+  filter: invert(1) hue-rotate(195deg) brightness(0.82) contrast(0.92) saturate(0.35);
+}
 .leaflet-control-attribution {
   background: rgba(11, 22, 32, 0.8) !important;
   color: #b7c0c8 !important;
