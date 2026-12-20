@@ -288,7 +288,7 @@ export function RoutesView() {
                     </span>{" "}
                     entregas ·{" "}
                     <span className="font-semibold text-fg">
-                      <Ticker value={trip.deliveredKg} suffix=" kg" />
+                      <Ticker key={r.code} value={trip.deliveredKg} suffix=" kg" />
                     </span>
                   </p>
                   <button

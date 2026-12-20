@@ -72,7 +72,7 @@ export function RouteMap({ geo, route, focus, player, follow, overview, onSelect
   // Mapa: se crea una vez.
   useEffect(() => {
     if (!box.current || map.current) return;
-    const m = L.map(box.current, { zoomControl: false, attributionControl: true });
+    const m = L.map(box.current, { zoomControl: false, attributionControl: true, zoomSnap: 0.5 });
     L.control.zoom({ position: "bottomright" }).addTo(m);
     // Teselas estándar de OpenStreetMap; el tono oscuro se logra con un filtro CSS sobre esta capa.
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
